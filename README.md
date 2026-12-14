@@ -1,33 +1,37 @@
-# João Filipe Gomes
+<img src="assets/banner.png" alt="João Filipe Gomes: portfolio reporting, wealth management, Python for finance" width="100%">
 
-Portfolio reporting and wealth management. I work with Excel, Power Query and automation, and I am learning Python and SQL for financial reconciliations.
+### What I do
+
+- **Portfolio reporting**: AUM, reconciliations, factsheets, FX monitoring.
+- **Automation**: Excel, Power Query and Copilot workflows with control totals and audit trails.
+- **Python for finance**: valuation, fixed income, derivatives and project appraisal, each checked against hand calculations.
 
 All data in these repositories is fictional or synthetic. Each project says in its README how it was checked and what its limits are.
 
-## Python for finance
+### 📈 Python for finance
 
-| Project | What it does |
-|---|---|
-| [etf-monte-carlo](https://github.com/SrEngenheiro882/etf-monte-carlo) | Monte Carlo projection of ETFs (geometric Brownian motion), a Python port of my master's thesis model |
-| [fixed-income-toolkit](https://github.com/SrEngenheiro882/fixed-income-toolkit) | Fixed-rate bond valuation from a spot curve: accrued interest, YTM, total return, day counts |
-| [derivatives-toolkit](https://github.com/SrEngenheiro882/derivatives-toolkit) | Corporate hedging: FX forwards with bank margin, futures margin accounts, swaps, put versus forward |
-| [equity-valuation-toolkit](https://github.com/SrEngenheiro882/equity-valuation-toolkit) | Company valuation: dividends, CAPM and betas, WACC, FCFF/FCFE, EVA, multiples, sum of the parts |
-| [capital-budgeting-toolkit](https://github.com/SrEngenheiro882/capital-budgeting-toolkit) | Project appraisal: cash flows, NPV/IRR/payback, loan all-in cost, WACC and APV, sensitivity |
+<p>
+  <a href="https://github.com/SrEngenheiro882/etf-monte-carlo"><img src="assets/etf-monte-carlo.png" alt="ETF Monte Carlo" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/fixed-income-toolkit"><img src="assets/fixed-income-toolkit.png" alt="Fixed Income Toolkit" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/derivatives-toolkit"><img src="assets/derivatives-toolkit.png" alt="Derivatives Toolkit" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/equity-valuation-toolkit"><img src="assets/equity-valuation-toolkit.png" alt="Equity Valuation Toolkit" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/capital-budgeting-toolkit"><img src="assets/capital-budgeting-toolkit.png" alt="Capital Budgeting Toolkit" width="32%"></a>
+</p>
 
-## Excel, Power Query and Copilot
+### 📊 Excel, Power Query and Copilot
 
-| Project | What it does |
-|---|---|
-| [copilot-excel-skills](https://github.com/SrEngenheiro882/copilot-excel-skills) | Reusable Copilot in Excel skills for investment reporting and data quality |
-| [powerquery-statement-consolidation](https://github.com/SrEngenheiro882/powerquery-statement-consolidation) | Consolidate multi-currency bank statements into an import-ready table |
-| [personal-finance-dashboard](https://github.com/SrEngenheiro882/personal-finance-dashboard) | Single-file portfolio dashboard: holdings, allocation, returns |
+<p>
+  <a href="https://github.com/SrEngenheiro882/copilot-excel-skills"><img src="assets/copilot-excel-skills.png" alt="Copilot Excel Skills" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/powerquery-statement-consolidation"><img src="assets/powerquery-statement-consolidation.png" alt="Power Query Statement Consolidation" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/personal-finance-dashboard"><img src="assets/personal-finance-dashboard.png" alt="Personal Finance Dashboard" width="32%"></a>
+</p>
 
-## Hospitality analytics
+### 🏨 Hospitality analytics
 
-| Project | What it does |
-|---|---|
-| [hotel-revenue-management-kpis](https://github.com/SrEngenheiro882/hotel-revenue-management-kpis) | Hotel revenue management KPIs explained: occupancy, ADR, RevPAR, GOP, break-even |
+<p>
+  <a href="https://github.com/SrEngenheiro882/hotel-revenue-management-kpis"><img src="assets/hotel-revenue-management-kpis.png" alt="Hotel Revenue Management KPIs" width="32%"></a>
+</p>
 
-## Contact
+### Contact
 
-[LinkedIn](https://www.linkedin.com/in/joao-filipe-gomes)
+<a href="https://www.linkedin.com/in/joao-filipe-gomes"><img src="https://img.shields.io/badge/LinkedIn-joao--filipe--gomes-005966?style=flat-square" alt="LinkedIn"></a>
