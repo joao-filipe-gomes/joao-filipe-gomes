@@ -34,4 +34,4 @@ All data in these repositories is fictional or synthetic. Each project says in i
 
 ### Contact
 
-<a href="https://www.linkedin.com/in/joao-filipe-gomes"><img src="https://img.shields.io/badge/LinkedIn-joao--filipe--gomes-005966?style=flat-square" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/joao-filipe-gomes"><img src="assets/linkedin.png" alt="Connect on LinkedIn" height="40"></a>
