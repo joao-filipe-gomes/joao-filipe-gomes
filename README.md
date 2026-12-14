@@ -19,6 +19,12 @@ All data in these repositories is fictional or synthetic. Each project says in i
   <a href="https://github.com/joao-filipe-gomes/merger-eps-toolkit"><img src="assets/merger-eps-toolkit.png" alt="Merger EPS Toolkit" width="32%"></a>
 </p>
 
+### 🧮 Live calculators
+
+<p>
+  <a href="https://joao-filipe-gomes.github.io/finance-calculators/"><img src="assets/finance-calculators.png" alt="Finance Calculators (live demo)" width="32%"></a>
+</p>
+
 ### 📊 Excel, Power Query and Copilot
 
 <p>
