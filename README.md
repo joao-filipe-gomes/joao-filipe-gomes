@@ -11,26 +11,26 @@ All data in these repositories is fictional or synthetic. Each project says in i
 ### 📈 Python for finance
 
 <p>
-  <a href="https://github.com/SrEngenheiro882/etf-monte-carlo"><img src="assets/etf-monte-carlo.png" alt="ETF Monte Carlo" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/fixed-income-toolkit"><img src="assets/fixed-income-toolkit.png" alt="Fixed Income Toolkit" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/derivatives-toolkit"><img src="assets/derivatives-toolkit.png" alt="Derivatives Toolkit" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/equity-valuation-toolkit"><img src="assets/equity-valuation-toolkit.png" alt="Equity Valuation Toolkit" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/capital-budgeting-toolkit"><img src="assets/capital-budgeting-toolkit.png" alt="Capital Budgeting Toolkit" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/merger-eps-toolkit"><img src="assets/merger-eps-toolkit.png" alt="Merger EPS Toolkit" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/etf-monte-carlo"><img src="assets/etf-monte-carlo.png" alt="ETF Monte Carlo" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/fixed-income-toolkit"><img src="assets/fixed-income-toolkit.png" alt="Fixed Income Toolkit" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/derivatives-toolkit"><img src="assets/derivatives-toolkit.png" alt="Derivatives Toolkit" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/equity-valuation-toolkit"><img src="assets/equity-valuation-toolkit.png" alt="Equity Valuation Toolkit" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/capital-budgeting-toolkit"><img src="assets/capital-budgeting-toolkit.png" alt="Capital Budgeting Toolkit" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/merger-eps-toolkit"><img src="assets/merger-eps-toolkit.png" alt="Merger EPS Toolkit" width="32%"></a>
 </p>
 
 ### 📊 Excel, Power Query and Copilot
 
 <p>
-  <a href="https://github.com/SrEngenheiro882/copilot-excel-skills"><img src="assets/copilot-excel-skills.png" alt="Copilot Excel Skills" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/powerquery-statement-consolidation"><img src="assets/powerquery-statement-consolidation.png" alt="Power Query Statement Consolidation" width="32%"></a>
-  <a href="https://github.com/SrEngenheiro882/personal-finance-dashboard"><img src="assets/personal-finance-dashboard.png" alt="Personal Finance Dashboard" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/copilot-excel-skills"><img src="assets/copilot-excel-skills.png" alt="Copilot Excel Skills" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/powerquery-statement-consolidation"><img src="assets/powerquery-statement-consolidation.png" alt="Power Query Statement Consolidation" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/personal-finance-dashboard"><img src="assets/personal-finance-dashboard.png" alt="Personal Finance Dashboard" width="32%"></a>
 </p>
 
 ### 🏨 Hospitality analytics
 
 <p>
-  <a href="https://github.com/SrEngenheiro882/hotel-revenue-management-kpis"><img src="assets/hotel-revenue-management-kpis.png" alt="Hotel Revenue Management KPIs" width="32%"></a>
+  <a href="https://github.com/joao-filipe-gomes/hotel-revenue-management-kpis"><img src="assets/hotel-revenue-management-kpis.png" alt="Hotel Revenue Management KPIs" width="32%"></a>
 </p>
 
 ### Contact
