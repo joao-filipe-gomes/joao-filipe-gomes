@@ -4,7 +4,7 @@
 
 - **Portfolio reporting**: AUM, reconciliations, factsheets, FX monitoring.
 - **Automation**: Excel, Power Query and Copilot workflows with control totals and audit trails.
-- **Python for finance**: valuation, fixed income, derivatives and project appraisal, each checked against hand calculations.
+- **Python for finance**: valuation, fixed income, derivatives, project appraisal and M&A, each checked against hand calculations.
 
 All data in these repositories is fictional or synthetic. Each project says in its README how it was checked and what its limits are.
 
@@ -16,6 +16,7 @@ All data in these repositories is fictional or synthetic. Each project says in i
   <a href="https://github.com/SrEngenheiro882/derivatives-toolkit"><img src="assets/derivatives-toolkit.png" alt="Derivatives Toolkit" width="32%"></a>
   <a href="https://github.com/SrEngenheiro882/equity-valuation-toolkit"><img src="assets/equity-valuation-toolkit.png" alt="Equity Valuation Toolkit" width="32%"></a>
   <a href="https://github.com/SrEngenheiro882/capital-budgeting-toolkit"><img src="assets/capital-budgeting-toolkit.png" alt="Capital Budgeting Toolkit" width="32%"></a>
+  <a href="https://github.com/SrEngenheiro882/merger-eps-toolkit"><img src="assets/merger-eps-toolkit.png" alt="Merger EPS Toolkit" width="32%"></a>
 </p>
 
 ### 📊 Excel, Power Query and Copilot
