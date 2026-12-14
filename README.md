@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="João Filipe Gomes: portfolio reporting, wealth management, Python for finance" width="100%">
+<img src="assets/banner-claude.png" alt="João Filipe Gomes: portfolio reporting, wealth management, Python for finance" width="100%">
 
 ### What I do
 
